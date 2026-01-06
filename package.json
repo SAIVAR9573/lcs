@@ -1,0 +1,18 @@
+{
+  "name": "api_dsa",
+  "version": "1.0.0",
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "keywords": [],
+  "author": "Sai Varshith",
+  "license": "ISC",
+  "description": "API for DSA problems",
+  "dependencies": {
+    "express": "^5.2.1",
+    "axios": "^1.13.2"
+  }
+}
+
